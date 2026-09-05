@@ -240,6 +240,7 @@ Additional bonus courses and problem solving exercises.
 * [AI Breakfast](https://aibreakfast.beehiiv.com/)
 * [TLDR AI](https://tldr.tech/ai)
 * [The Neuron](https://www.theneurondaily.com/)
+* [AI Weekly](https://aiweekly.co/) - Discover what AI experts are reading and sharing right now.
 
 ### AI Blogs
 * [Google AI Blogs](https://ai.google/discover/blogs/)
