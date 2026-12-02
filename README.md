@@ -12,7 +12,7 @@
 
 ## **Website & Autofill Extension**
 
-[![Apply to jobs in seconds with Zapply.](apply-faster-banner.png)](https://app.zapply.jobs/onboarding/?ref=github-cta-aadi1011)
+[![Apply to jobs in seconds with Zapply.](resources/sponsor/apply-faster-banner.png)](https://app.zapply.jobs/onboarding/?ref=github-cta-aadi1011)
 
 Explore Zapply’s website and check out:
 - Our Chrome extension, which autofills job applications in seconds.
@@ -23,7 +23,7 @@ Experience an advanced career journey with us! 🚀
 
 <p align="center">
 <a href="https://app.zapply.jobs/onboarding/?ref=github-cta-aadi1011">
-<img src="get-started-button.png" alt="Visit Zapply" width="700">
+<img src="resources/sponsor/get-started-button.png" alt="Visit Zapply" width="700">
 </a>
 </p>
 <p align="right"><sub>Sponsored by Zapply</sub></p>
